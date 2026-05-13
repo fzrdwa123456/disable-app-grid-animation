@@ -1,0 +1,7 @@
+{
+    "uuid": "disable-app-grid-animation@custom",
+    "name": "Disable App Grid Animation",
+    "description": "Instantly show/hide the app grid without animation.",
+    "shell-version": [ "50" ],
+    "url": ""
+}
